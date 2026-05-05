@@ -3,7 +3,7 @@ Airport Management System
 
 A console-based Airport Management System built in C that handles core airport operations such as flight management, passenger booking, and seat allocation.
 
-This project is designed to demonstrate structured programming concepts, data handling, and user interaction through a simple terminal interface.
+This project is designed to demonstrate structured programming concepts, data handling, and user interaction through a simple terminal interface
 
 Features:
 
